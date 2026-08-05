@@ -1,0 +1,70 @@
+{
+  "snapshot_version": "1.0.0",
+  "published_on": "2026-08-05",
+  "project": "Align",
+  "team": "Team 9 — Blochnium",
+  "disclosure": "Selected aggregate results only; generating code, raw outputs, datasets, and detailed formulation are withheld.",
+  "studies": [
+    {
+      "id": "end_to_end_432",
+      "title": "End-to-end 432-variable benchmark",
+      "setting": {
+        "reservoirs": 3,
+        "sectors": 3,
+        "periods": 12,
+        "allocation_levels": 4,
+        "binary_variables": 432,
+        "evaluator": "Common full-policy scenario evaluator"
+      },
+      "results": [
+        { "method": "Deterministic LP", "shortage_mcm": 45.0, "jain_fairness": 0.988, "scenario_feasibility": 0.70 },
+        { "method": "Rule curve", "shortage_mcm": 1432.8, "jain_fairness": 0.484, "scenario_feasibility": 1.00 },
+        { "method": "NSGA-II", "shortage_mcm": 640.8, "jain_fairness": 0.943, "scenario_feasibility": 1.00 },
+        { "method": "Proposed hybrid surrogate", "shortage_mcm": 93.7, "jain_fairness": 0.994, "scenario_feasibility": 1.00 }
+      ],
+      "limitation": "Multi-metric fixture comparison; not evidence that one method dominates every method or basin."
+    },
+    {
+      "id": "full_policy_blocks",
+      "title": "Full-policy conditional-block comparison",
+      "setting": {
+        "full_policy_binary_variables": 432,
+        "blocks_per_variant": 36,
+        "variants": ["Standard", "Warm-XY"],
+        "execution": "Ideal GPU simulator",
+        "physical_quantum_hardware": false
+      },
+      "results": [
+        { "variant": "Standard", "shortage_mcm": 376.2, "jain_fairness": 0.946 },
+        { "variant": "Warm-XY", "shortage_mcm": 251.1, "jain_fairness": 0.976 }
+      ],
+      "reported_change": { "shortage_reduction_percent": 33.3, "fairness_increase": 0.030 },
+      "limitation": "Conditional small-block extension; not a 432-qubit execution and not quantum-advantage evidence."
+    },
+    {
+      "id": "qaoa_ablation_12q",
+      "title": "Ten-seed warm-start ablation",
+      "setting": {
+        "qubits": 12,
+        "paired_seeds": 10,
+        "shots_per_seed": 1024,
+        "simulator": "Qiskit Aer ideal CPU simulator",
+        "benchmark": "Exact classical enumeration",
+        "physical_quantum_hardware": false
+      },
+      "results": [
+        { "variant": "Standard QAOA", "feasible_sample_probability": 0.093, "optimal_sample_probability": 0.0002 },
+        { "variant": "Warm-start", "feasible_sample_probability": 0.393, "optimal_sample_probability": 0.0332 }
+      ],
+      "reported_ratio": { "feasible_sample_probability": 4.2, "optimal_sample_probability_approx": 166 },
+      "limitation": "Small ideal-simulator fixture; ratios do not imply the same scaling on hardware or larger models."
+    }
+  ],
+  "claims_not_made": [
+    "Quantum advantage",
+    "Physical quantum hardware execution",
+    "A 432-qubit experiment",
+    "Production or operational certification",
+    "Independent reproducibility from this limited public snapshot"
+  ]
+}

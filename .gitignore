@@ -1,0 +1,37 @@
+# Local operating-system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*~
+
+# Local servers and runtime artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+*.log
+
+# Secrets and private configuration — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Private research artifacts — never add to this public snapshot
+dataset/
+datasets/
+raw/
+results/raw/
+payloads/
+notebooks/
+*.ipynb
+*.xlsx
+*.xls
+*.parquet
+*.zip

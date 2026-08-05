@@ -1,0 +1,21 @@
+study,method_or_variant,metric,value,unit_or_scale,setting
+end_to_end_432,deterministic_lp,expected_shortage,45.0,MCM,common full-policy evaluator
+end_to_end_432,deterministic_lp,jain_fairness,0.988,0_to_1,common full-policy evaluator
+end_to_end_432,deterministic_lp,scenario_feasibility,0.70,0_to_1,common full-policy evaluator
+end_to_end_432,rule_curve,expected_shortage,1432.8,MCM,common full-policy evaluator
+end_to_end_432,rule_curve,jain_fairness,0.484,0_to_1,common full-policy evaluator
+end_to_end_432,rule_curve,scenario_feasibility,1.00,0_to_1,common full-policy evaluator
+end_to_end_432,nsga_ii,expected_shortage,640.8,MCM,common full-policy evaluator
+end_to_end_432,nsga_ii,jain_fairness,0.943,0_to_1,common full-policy evaluator
+end_to_end_432,nsga_ii,scenario_feasibility,1.00,0_to_1,common full-policy evaluator
+end_to_end_432,proposed_hybrid_surrogate,expected_shortage,93.7,MCM,common full-policy evaluator
+end_to_end_432,proposed_hybrid_surrogate,jain_fairness,0.994,0_to_1,common full-policy evaluator
+end_to_end_432,proposed_hybrid_surrogate,scenario_feasibility,1.00,0_to_1,common full-policy evaluator
+full_policy_blocks,standard,shortage,376.2,MCM,36 conditional blocks on ideal GPU simulator
+full_policy_blocks,warm_xy,shortage,251.1,MCM,36 conditional blocks on ideal GPU simulator
+full_policy_blocks,standard,jain_fairness,0.946,0_to_1,36 conditional blocks on ideal GPU simulator
+full_policy_blocks,warm_xy,jain_fairness,0.976,0_to_1,36 conditional blocks on ideal GPU simulator
+qaoa_ablation_12q,standard_qaoa,feasible_sample_probability,0.093,0_to_1,10 paired seeds; 1024 shots; Qiskit Aer
+qaoa_ablation_12q,warm_start,feasible_sample_probability,0.393,0_to_1,10 paired seeds; 1024 shots; Qiskit Aer
+qaoa_ablation_12q,standard_qaoa,optimal_sample_probability,0.0002,0_to_1,10 paired seeds; 1024 shots; exact classical benchmark
+qaoa_ablation_12q,warm_start,optimal_sample_probability,0.0332,0_to_1,10 paired seeds; 1024 shots; exact classical benchmark
